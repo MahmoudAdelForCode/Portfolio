@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vCard - Personal Portfolio</title>
+
+    <!--
+    - favicon
+  -->
+    <link
+      rel="shortcut icon"
+      href="./assets/images/logo.ico"
+      type="image/x-icon"
+    />
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+      <!--
+      - #SIDEBAR
+    -->
+
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="./assets/images/Mahmoud.jpg"
+              alt="Richard hanrick"
+              width="80"
+            />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Richard hanrick">Mahmoud Al_Dahshan</h1>
+
+            <p class="title">Web developer</p>
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Show Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:richard@example.com" class="contact-link"
+                  >richard@example.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+
+                <a href="tel:+12133522795" class="contact-link"
+                  >+1 (213) 352-2795</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Birthday</p>
+
+                <time datetime="1982-06-23">June 23, 1982</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+
+                <address>Sacramento, California, USA</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a href="#" class="social-link">
+                <ion-icon name="logo-facebook"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a href="#" class="social-link">
+                <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a href="#" class="social-link">
+                <ion-icon name="logo-instagram"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #NAVBAR
+      -->
+
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <button class="navbar-link active" data-nav-link>About</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Resume</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Portfolio</button>
+            </li>
+
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Contact</button>
+            </li>
+          </ul>
+        </nav>
+
+        <!--
+        - #ABOUT
+      -->
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">About me</h2>
+          </header>
+
+          <section class="about-text">
+            <p>
+              I'm a Software Engineer specialized in building modern, scalable
+              web applications using ASP.NET Core for the backend and React for
+              the frontend. I focus on transforming complex business
+              requirements into clean, efficient, and maintainable code.
+            </p>
+
+            <p>
+              My goal is to develop systems that are not only robust and secure
+              but also intuitive for users and easy to maintain for teams. I
+              care deeply about user experience and system architecture,
+              ensuring that every API endpoint and UI component serves a clear
+              purpose and contributes to overall usability. I bring a personal
+              touch to every project by aligning technology solutions with your
+              brand identity and product goals. I've had the opportunity to
+              build and contribute to enterprise-level applications for
+              well-known companies, delivering products that are performant,
+              elegant, and impactful.
+            </p>
+          </section>
+
+          <!--
+          - service
+        -->
+
+          <section class="service">
+            <h3 class="h3 service-title">What i'm doing</h3>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <div class="service-icon-box">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      color="gold"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-code-icon lucide-code"
+                    >
+                      <path d="m16 18 6-6-6-6" />
+                      <path d="m8 6-6 6 6 6" />
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    Building Scalable Web APIs
+                  </h4>
+
+                  <p class="service-item-text">
+                    Developing secure and high-performance RESTful APIs using
+                    ASP.NET Core, with a focus on clean architecture,
+                    maintainability, and scalability.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    color="gold"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-monitor-smartphone-icon lucide-monitor-smartphone"
+                  >
+                    <path
+                      d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"
+                    />
+                    <path d="M10 19v-3.96 3.15" />
+                    <path d="M7 19h5" />
+                    <rect width="6" height="10" x="16" y="12" rx="2" />
+                  </svg>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    Creating Dynamic Front-End Interfaces
+                  </h4>
+
+                  <p class="service-item-text">
+                    Designing and implementing responsive user interfaces with
+                    React.js, ensuring seamless user experience and integration
+                    with back-end services.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    color="gold"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-git-merge-icon lucide-git-merge"
+                  >
+                    <circle cx="18" cy="18" r="3" />
+                    <circle cx="6" cy="6" r="3" />
+                    <path d="M6 21V9a9 9 0 0 0 9 9" />
+                  </svg>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    System Architecture & Integration
+                  </h4>
+
+                  <p class="service-item-text">
+                    Designing backend structures, databases, and service
+                    integrations (e.g., third-party APIs, microservices) that
+                    power modern web applications efficiently.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    color="gold"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-brush-cleaning-icon lucide-brush-cleaning"
+                  >
+                    <path d="m16 22-1-4" />
+                    <path
+                      d="M19 13.99a1 1 0 0 0 1-1V12a2 2 0 0 0-2-2h-3a1 1 0 0 1-1-1V4a2 2 0 0 0-4 0v5a1 1 0 0 1-1 1H6a2 2 0 0 0-2 2v.99a1 1 0 0 0 1 1"
+                    />
+                    <path
+                      d="M5 14h14l1.973 6.767A1 1 0 0 1 20 22H4a1 1 0 0 1-.973-1.233z"
+                    />
+                    <path d="m8 22 1-4" />
+                  </svg>
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    Code Quality & Best Practices
+                  </h4>
+
+                  <p class="service-item-text">
+                    Writing clean, testable code using modern development
+                    practices like SOLID principles, unit testing, Git
+                    versioning, and CI/CD pipelines for professional-grade
+                    delivery.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <!--
+          - testimonials
+        -->
+
+          <section class="testimonials">
+            <h3 class="h3 testimonials-title">Testimonials</h3>
+
+            <ul class="testimonials-list has-scrollbar">
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="./assets/images/avatar-1.png"
+                      alt="Daniel lewis"
+                      width="60"
+                      data-testimonials-avatar
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Omar K., CTO at HealthSync
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      “We needed a secure, scalable API for our mobile app
+                      backend. Mahmoud handled the .NET Core integration
+                      professionally and was proactive in solving issues before
+                      they happened. We loved the clean code and smart
+                      architecture.”
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="./assets/images/avatar-2.png"
+                      alt="Jessica miller"
+                      width="60"
+                      data-testimonials-avatar
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Sara T., Product Manager at Evently
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      “Mahmoud developed a full-stack web platform for our
+                      booking system using React and ASP.NET Core. The process
+                      was smooth and transparent. He understood our needs
+                      clearly and delivered beyond expectations. Highly
+                      recommended!”
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="./assets/images/avatar-3.png"
+                      alt="Emily evans"
+                      width="60"
+                      data-testimonials-avatar
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    Lina M., Operations Lead at FinTechPro
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      “He created an intuitive front-end interface in React that
+                      made our internal system 10x easier to use. Not only is he
+                      technically skilled, but he also has a strong sense of
+                      user experience. The collaboration was excellent from
+                      start to finish.”
+                    </p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img
+                      src="./assets/images/avatar-4.png"
+                      alt="Henry william"
+                      width="60"
+                      data-testimonials-avatar
+                    />
+                  </figure>
+
+                  <h4
+                    class="h4 testimonials-item-title"
+                    data-testimonials-title
+                  >
+                    James W., Senior Developer at CodeHub
+                  </h4>
+
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>
+                      “We had a complex legacy system that needed to be
+                      restructured. Mahmoud migrated our backend to ASP.NET Core
+                      and built modern components in React. He’s very
+                      detail-oriented and always puts the client first.”
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <!--
+          - testimonials modal
+        -->
+
+          <div class="modal-container" data-modal-container>
+            <div class="overlay" data-overlay></div>
+
+            <section class="testimonials-modal">
+              <button class="modal-close-btn" data-modal-close-btn>
+                <ion-icon name="close-outline"></ion-icon>
+              </button>
+
+              <div class="modal-img-wrapper">
+                <figure class="modal-avatar-box">
+                  <img
+                    src="./assets/images/avatar-1.png"
+                    alt="Daniel lewis"
+                    width="80"
+                    data-modal-img
+                  />
+                </figure>
+
+                <img src="./assets/images/icon-quote.svg" alt="quote icon" />
+              </div>
+
+              <div class="modal-content">
+                <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+                <time datetime="2021-06-14">14 June, 2021</time>
+
+                <div data-modal-text>
+                  <p>
+                    Richard was hired to create a corporate identity. We were
+                    very pleased with the work done. She has a lot of experience
+                    and is very concerned about the needs of client. Lorem ipsum
+                    dolor sit amet, ullamcous cididt consectetur adipiscing
+                    elit, seds do et eiusmod tempor incididunt ut laborels
+                    dolore magnarels alia.
+                  </p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!--
+          - clients
+        -->
+
+          <section class="clients">
+            <h3 class="h3 clients-title">Clients</h3>
+
+            <ul class="clients-list has-scrollbar">
+              <li class="clients-item">
+                <a href="#">
+                  <img
+                    src="./assets/images/logo-1-color.png"
+                    alt="client logo"
+                  />
+                </a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#">
+                  <img
+                    src="./assets/images/logo-2-color.png"
+                    alt="client logo"
+                  />
+                </a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#">
+                  <img
+                    src="./assets/images/logo-3-color.png"
+                    alt="client logo"
+                  />
+                </a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#">
+                  <img
+                    src="./assets/images/logo-4-color.png"
+                    alt="client logo"
+                  />
+                </a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#">
+                  <img
+                    src="./assets/images/logo-5-color.png"
+                    alt="client logo"
+                  />
+                </a>
+              </li>
+
+              <li class="clients-item">
+                <a href="#">
+                  <img
+                    src="./assets/images/logo-6-color.png"
+                    alt="client logo"
+                  />
+                </a>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!--
+        - #RESUME
+      -->
+
+        <article class="resume" data-page="resume">
+          <header>
+            <h2 class="h2 article-title">Resume</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Bachelor’s Degree in Computer Science
+                </h4>
+
+                <span>2025 — 2026</span>
+
+                <p class="timeline-text">
+                  Faculty of Computers and Information, Zagazig University
+                  Studied core subjects including Software Engineering,
+                  Algorithms, Databases, Web Development, and System Design.
+                  Gained hands-on experience in building real-world applications
+                  using ASP.NET Core, C#, React, and SQL.
+                </p>
+              </li>
+
+              
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Experience</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">🛒 E-Commerce Web API (Personal Project)</h4>
+
+                <span>Self-Initiated | Aug 2024 – Dec 2024</span>
+
+                <p class="timeline-text">
+              uilt a complete E-Commerce backend using ASP.NET Core Web API, implementing product catalog, shopping cart, order management, and user authentication.
+
+Designed a scalable architecture using Repository & Unit of Work patterns to manage database interactions with Entity Framework Core.
+
+Implemented JWT-based authentication and role-based authorization (Admin, Customer).
+
+Added product filtering, pagination, and search capabilities via RESTful endpoints.
+
+Developed an Admin Dashboard API layer to manage products, categories, inventory, and orders.
+
+Integrated Stripe API for secure payment processing and order checkout.
+
+Documented the API with Swagger/OpenAPI and hosted it on GitHub for public use.
+
+
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">🏦 Banking Transaction System (Personal Project)</h4>
+
+                <span>Self-Initiated | Jan 2025 – Present</span>
+
+                <p class="timeline-text">
+              Developed a secure Banking Transaction System using ASP.NET Core Web API, focusing on clean architecture and layered structure.
+
+Implemented features such as account creation, balance inquiry, deposit, withdrawal, and transaction history.
+
+Integrated JWT authentication and role-based access (Admin, Customer) to protect API endpoints.
+
+Applied Entity Framework Core with code-first approach and SQL Server for data storage.
+
+Handled edge cases like insufficient funds and duplicate transactions with proper exception handling.
+
+Documented the API using Swagger and version-controlled the project using Git.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">🎓 Graduation Project – Student Management System</h4>
+
+                <span>Sep 2024 – Jun 2025</span>
+
+                <p class="timeline-text">
+            Developed a full-featured Student Management System using ASP.NET Core Web API for the backend and React.js for the frontend.
+
+Implemented modules for student registration, course enrollment, attendance tracking, and grade management.
+
+Applied JWT authentication, role-based access (Admin, Teacher, Student), and data validation across the system.
+
+Used Entity Framework Core for database management and followed clean architecture principles.
+
+Managed source code via GitHub and presented the system as part of the graduation requirements.
+
+
+                </p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="skill">
+            <h3 class="h3 skills-title">My skills</h3>
+
+            <ul class="skills-list content-card">
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">ASP.NET Core & C#</h5>
+                  <data value="80">90%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 80%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Database Management (SQL Server & EF Core)</h5>
+                  <data value="70">80%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 70%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Authentication & Security</h5>
+                  <data value="90">80%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 90%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">React.js & Front-End Development</h5>
+                  <data value="50">50%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 50%"></div>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!--
+        - #PORTFOLIO
+      -->
+
+    <!--
+  - #PORTFOLIO
+-->
+
+<article class="portfolio" data-page="portfolio">
+  <header>
+    <h2 class="h2 article-title">Portfolio</h2>
+  </header>
+
+  <section class="projects">
+    <!-- Filter Buttons -->
+    <ul class="filter-list">
+      <li class="filter-item">
+        <button class="active" data-filter-btn>All</button>
+      </li>
+      <li class="filter-item">
+        <button data-filter-btn>Back-End</button>
+      </li>
+      <li class="filter-item">
+        <button data-filter-btn>Front-End</button>
+      </li>
+    </ul>
+
+    <!-- Mobile Filter Select -->
+    <div class="filter-select-box">
+      <button class="filter-select" data-select>
+        <div class="select-value" data-selecct-value>
+          All Projects
+        </div>
+        <div class="select-icon">
+          <ion-icon name="chevron-down"></ion-icon>
+        </div>
+      </button>
+
+      <ul class="select-list">
+        <li class="select-item">
+          <button data-select-item>All</button>
+        </li>
+        <li class="select-item">
+          <button data-select-item>Back-End</button>
+        </li>
+        <li class="select-item">
+          <button data-select-item>Front-End</button>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Projects Grid -->
+    <ul class="project-list">
+      
+      <!-- Back-End Projects -->
+      <li class="project-item active" data-filter-item data-category="back-end">
+        <div class="project-card">
+          <div class="project-header">
+            <h3 class="project-title">Ecommerce</h3>
+            <a href="https://github.com/MahmoudAdelForCode/Ecommerce" target="_blank" rel="noopener noreferrer" class="github-link" title="View on GitHub">
+              <ion-icon name="eye-outline"></ion-icon>
+            </a>
+          </div>
+          
+          <p class="project-description">
+            Full-featured e-commerce platform with product management, shopping cart, and order processing capabilities
+          </p>
+          
+         <div class="tech-stack">
+            <span class="tech-tag">C#</span>
+            <span class="tech-tag">.NET Core</span>
+            <span class="tech-tag">SQL Server</span>
+            <span class="tech-tag">JWT Auth</span>
+          </div>
+          
+          <div class="project-category-badge">Back-End</div>
+        </div>
+      </li>
+
+      <li class="project-item active" data-filter-item data-category="back-end">
+        <div class="project-card">
+          <div class="project-header">
+            <h3 class="project-title">Banking System API</h3>
+            <a href="https://github.com/MahmoudAdelForCode/BankingSystemApi" target="_blank" rel="noopener noreferrer" class="github-link" title="View on GitHub">
+              <ion-icon name="eye-outline"></ion-icon>
+            </a>
+          </div>
+          
+          <p class="project-description">
+            Secure banking API with account management, transactions, and authentication features
+          </p>
+          
+          <div class="tech-stack">
+            <span class="tech-tag">C#</span>
+            <span class="tech-tag">.NET Core</span>
+            <span class="tech-tag">SQL Server</span>
+            <span class="tech-tag">JWT Auth</span>
+          </div>
+          
+          <div class="project-category-badge">Back-End</div>
+        </div>
+      </li>
+
+      <li class="project-item active" data-filter-item data-category="back-end">
+        <div class="project-card">
+          <div class="project-header">
+            <h3 class="project-title">Ecommerce API</h3>
+            <a href="https://github.com/MahmoudAdelForCode/Ecomerce-Api" target="_blank" rel="noopener noreferrer" class="github-link" title="View on GitHub">
+              <ion-icon name="eye-outline"></ion-icon>
+            </a>
+          </div>
+          
+          <p class="project-description">
+            RESTful API for e-commerce operations including product catalog, user authentication, and order management
+          </p>
+          
+          <div class="tech-stack">
+            <span class="tech-tag">C#</span>
+            <span class="tech-tag">.NET Core</span>
+            <span class="tech-tag">SQL Server</span>
+            <span class="tech-tag">JWT Auth</span>
+          </div>
+          
+          <div class="project-category-badge">Back-End</div>
+        </div>
+      </li>
+
+      <!-- Front-End Projects -->
+      <li class="project-item active" data-filter-item data-category="front-end">
+        <div class="project-card">
+          <div class="project-header">
+            <h3 class="project-title">Coffee Shop</h3>
+            <a href="https://github.com/MahmoudAdelForCode/coffee" target="_blank" rel="noopener noreferrer" class="github-link" title="View on GitHub">
+              <ion-icon name="eye-outline"></ion-icon>
+            </a>
+          </div>
+          
+          <p class="project-description">
+            Modern coffee shop website with responsive design and interactive menu display
+          </p>
+          
+          <div class="tech-stack">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Responsive</span>
+          </div>
+          
+          <div class="project-category-badge">Front-End</div>
+        </div>
+      </li>
+
+      <li class="project-item active" data-filter-item data-category="front-end">
+        <div class="project-card">
+          <div class="project-header">
+            <h3 class="project-title">Khamsat</h3>
+            <a href="https://github.com/MahmoudAdelForCode/Khamsat" target="_blank" rel="noopener noreferrer" class="github-link" title="View on GitHub">
+              <ion-icon name="eye-outline"></ion-icon>
+            </a>
+          </div>
+          
+          <p class="project-description">
+            Freelance marketplace platform interface with modern UI/UX design
+          </p>
+          
+          <div class="tech-stack">
+            <span class="tech-tag">Html5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">Bootstrap</span>
+            <span class="tech-tag">Responsive</span>
+          </div>
+          
+          <div class="project-category-badge">Front-End</div>
+        </div>
+      </li>
+
+      <li class="project-item active" data-filter-item data-category="front-end">
+        <div class="project-card">
+          <div class="project-header">
+            <h3 class="project-title">Al-Maw'idha</h3>
+            <a href="https://github.com/MahmoudAdelForCode/Al-Maw-idha" target="_blank" rel="noopener noreferrer" class="github-link" title="View on GitHub">
+              <ion-icon name="eye-outline"></ion-icon>
+            </a>
+          </div>
+          
+          <p class="project-description">
+            Islamic educational platform with elegant Arabic typography and cultural design
+          </p>
+          
+          <div class="tech-stack">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Arabic UI</span>
+          </div>
+          
+          <div class="project-category-badge">Front-End</div>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+</article>
+
+   
+        <!--
+        - #CONTACT
+      -->
+
+        <article class="contact" data-page="contact">
+          <header>
+            <h2 class="h2 article-title">Contact</h2>
+          </header>
+
+          <section class="mapbox" data-mapbox>
+            <figure>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
+                width="400"
+                height="300"
+                loading="lazy"
+              ></iframe>
+            </figure>
+          </section>
+
+          <section class="contact-form">
+            <h3 class="h3 form-title">Contact Form</h3>
+
+            <form action="#" class="form" data-form>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  name="fullname"
+                  class="form-input"
+                  placeholder="Full name"
+                  required
+                  data-form-input
+                />
+
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="Email address"
+                  required
+                  data-form-input
+                />
+              </div>
+
+              <textarea
+                name="message"
+                class="form-input"
+                placeholder="Your Message"
+                required
+                data-form-input
+              ></textarea>
+
+              <button class="form-btn" type="submit" disabled data-form-btn>
+                <ion-icon name="paper-plane"></ion-icon>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <!--
+    - custom js link
+  -->
+    <script src="./assets/js/script.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
